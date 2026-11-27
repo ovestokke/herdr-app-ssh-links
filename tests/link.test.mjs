@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import test from 'node:test';
 
-const source = await readFile(new URL('../link.js', import.meta.url), 'utf8');
+const source = await readFile(new URL('../mods/herdr-app-ssh-links/link.js', import.meta.url), 'utf8');
 const stubbed = source
     .replace('import { hc, notify } from "herdr";', 'const { hc, notify } = stub;')
     .replace('import { helper } from "./mod-lib.js";', 'const { helper } = stub;')
