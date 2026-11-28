@@ -1,4 +1,4 @@
-# SSH Links for Herdr App
+# SSH Links
 
 Cmd-click (macOS) or Ctrl-click (Linux) a loopback HTTP(S) link in a **remote Herdr App terminal** to open it in your local browser. A URL like `http://localhost:3000/docs?tab=api#examples` keeps its port, path, query and fragment. Local terminals and ordinary web links behave as before. Just printing a link does not start a tunnel.
 

@@ -1,4 +1,4 @@
-# SSH Links for Herdr App
+# SSH Links
 
 Open a development server from a remote Herdr terminal without setting up a port forward by hand. Cmd-click on macOS or Ctrl-click on Linux. The browser opens on your computer and keeps the link's original address, port, path, query and fragment.
 
